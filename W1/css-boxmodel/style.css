@@ -1,0 +1,63 @@
+/* TODO 1: Give .card 20px of space inside it and a 5px solid dark border. */
+/* Outcome: The card has visible space between its text and a thick dark border around it. */
+/* Verify: Inspect shows padding 20 and border 5 around the card's content. */
+/* Reflect (in your Notes doc): Which part of the card grew when you added the padding, and which part when you added the border? */
+
+/* TODO 2: Make the card's 300px width include its padding and border. */
+/* Outcome: The card, including its space inside and its border, measures exactly 300px across when you inspect it, instead of being wider than 300px. */
+/* Verify: Inspect shows the card painted exactly 300px wide. */
+/* Reflect (in your Notes doc): What did the card's total width become before you fixed it, and which two additions explain the difference? */
+
+/* TODO 3: Put 30px of space below Note A and 20px above Note B, then measure the real gap. */
+/* Outcome: A visible gap separates Note A from Note B, and you have measured its real size. */
+/* Verify: before measuring, write down in your Notes doc the gap you expect between the two notes. Then measure the space between Note A's bottom border and Note B's top border with Inspect and compare with your prediction. */
+/* Reflect (in your Notes doc): Did your measurement match your prediction? If not, what did you assume about how the two spaces combine? */
+
+/* TODO 4: Centre the card horizontally on the page. */
+/* Outcome: The card sits in the middle of the page with the same amount of empty space on its left and right. */
+/* Verify: there is equal empty space to the left and right of the card. */
+/* Reflect (in your Notes doc): What did you have to change about the card, and how did you check that the space on the left and right really is equal? */
+
+/* TODO 5: Make the three links sit on one line but still accept padding and spacing. */
+/* Outcome: The Home, Sketches and About links sit side by side on one line, and each has room above and below its text. */
+/* Verify: Home, Sketches and About are side by side with 8px above and below the text. */
+/* Reflect (in your Notes doc): What happened to the vertical spacing before you changed how the links are laid out, and why did it not respond to your padding? */
+
+/* TODO 6: Pin the New badge to the top-right corner of the card. */
+/* Outcome: The New badge sits in the top-right corner of the card, a small distance in from both edges. */
+/* Verify: the badge sits 8px from the card's top and right edges, not the page's. */
+/* Reflect (in your Notes doc): What happens to the badge if you resize the preview, and which element is it measuring its position from? */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  margin: 0;
+  padding: 24px;
+  line-height: 1.5;
+}
+
+.card {
+  width: 300px;
+  background-color: #ffffff;
+}
+
+.badge {
+  background-color: #fde68a;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.note {
+  width: 200px;
+  padding: 10px;
+  border: 4px solid #1e293b;
+}
+.note-a { background-color: #fde68a; }
+.note-b { background-color: #bbf7d0; }
+
+.links a {
+  background-color: #e2e8f0;
+  color: #1e293b;
+  text-decoration: none;
+}
